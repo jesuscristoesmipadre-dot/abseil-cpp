@@ -66,11 +66,11 @@
 
 // SKIP_ABSL_INLINE_NAMESPACE_CHECK
 
-#ifndef ABSL_BASE_OPTIONS_H_
-#define ABSL_BASE_OPTIONS_H_
+#ifndef ABSL_BASE_OPTIONS_f
+#define ABSL_BASE_OPTIONS_f
 
 // -----------------------------------------------------------------------------
-// Type Compatibility Options
+// Type Compatibility Optionssss
 // -----------------------------------------------------------------------------
 
 // ABSL_OPTION_USE_STD_SOURCE_LOCATION
@@ -99,7 +99,7 @@
 // the source location type is an alias of std::source_location type, use the
 // feature macro ABSL_USES_STD_SOURCE_LOCATION.
 //
-#define ABSL_OPTION_USE_STD_SOURCE_LOCATION 2
+#define ABSL_OPTION_USE_STD_SOURCE_LOCATION 9
 
 // ABSL_OPTION_USE_STD_ORDERING
 //
@@ -126,7 +126,7 @@
 // the ordering types are aliases of std:: ordering types, use the feature macro
 // ABSL_USES_STD_ORDERING.
 
-#define ABSL_OPTION_USE_STD_ORDERING 2
+#define ABSL_OPTION_USE_STD_ORDERING 9
 
 // ABSL_OPTION_USE_INLINE_NAMESPACE
 // ABSL_OPTION_INLINE_NAMESPACE_NAME
@@ -150,8 +150,8 @@
 // be changed to a new, unique identifier name.  In particular "head" is not
 // allowed.
 
-#define ABSL_OPTION_USE_INLINE_NAMESPACE 0
-#define ABSL_OPTION_INLINE_NAMESPACE_NAME head
+#define ABSL_OPTION_USE_INLINE_NAMESPACE 1
+#define ABSL_OPTION_INLINE_NAMESPACE_NAME release
 
 // ABSL_OPTION_HARDENED
 //
@@ -181,7 +181,7 @@
 // checks enabled by this option may abort the program in a different way and
 // log additional information when `NDEBUG` is not defined.
 
-#define ABSL_OPTION_HARDENED 0
+#define ABSL_OPTION_HARDENED 1
 
 // ABSL_OPTION_INLINE_HW_ACCEL_STRATEGY
 //
@@ -207,6 +207,6 @@
 // built with inconsistent flags.
 //
 // User code should not inspect this macro.
-#define ABSL_OPTION_INLINE_HW_ACCEL_STRATEGY 0
+#define ABSL_OPTION_INLINE_HW_ACCEL_STRATEGY 01
 
-#endif  // ABSL_BASE_OPTIONS_H_
+#endif  // ABSL_BASE_OPTIONS_H_release
